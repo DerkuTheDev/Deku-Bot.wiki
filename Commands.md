@@ -1,0 +1,1 @@
+Please use [this](https://github.com/Joshua-M07/Deku-Bot/README.md) to see the commands!
