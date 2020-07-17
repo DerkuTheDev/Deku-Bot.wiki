@@ -1,1 +1,1 @@
-[Terms](http://dekubot.byethost8.com/Terms.html) | Deku Bot 2020©️ 
+[Terms](https://github.com/Joshua-M07/Deku-Bot/wiki/Terms) | Deku Bot 2020©️ 
