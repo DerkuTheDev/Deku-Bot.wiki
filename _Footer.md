@@ -1,1 +1,1 @@
-Deku Bot 2020©️ 
+[Terms](http://dekubot.byethost8.com/Terms.html) | Deku Bot 2020©️ 
