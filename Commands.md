@@ -1,1 +1,1 @@
-Please use [this](https://github.com/Joshua-M07/Deku-Bot/README.md) to see the commands!
+Please use [this](https://github.com/Joshua-M07/Deku-Bot/blob/master/README.md) to see the commands!
